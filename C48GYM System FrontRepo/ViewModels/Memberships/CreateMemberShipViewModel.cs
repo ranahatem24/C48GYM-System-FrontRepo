@@ -1,6 +1,6 @@
 ﻿using System.ComponentModel.DataAnnotations;
 
-namespace GymManagement.ViewModels.Memberships
+namespace C48GYM_System_FrontRepo.ViewModels.Memberships
 {
     public class CreateMemberShipViewModel
     {
